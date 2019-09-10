@@ -1,7 +1,7 @@
 Name: libiscsi
 Summary: iSCSI client library
 Version: 1.18.0
-Release: 6%{?dist}
+Release: 7%{?dist}
 License: LGPLv2+
 URL: https://github.com/sahlberg/%{name}
 
@@ -112,6 +112,11 @@ The libiscsi-devel package includes the header files for libiscsi.
 %{_libdir}/pkgconfig/libiscsi.pc
 
 %changelog
+* Sun Jun 30 2019 Danilo de Paula <ddepaula@redhat.com> - 1.18.0-7
+- Rebuild all virt packages to fix RHEL's upgrade path
+- Resolves: rhbz#1696354
+  (Ensure modular RPM upgrade path [ZStream Clone] [rhel-8.0.0.z])
+
 * Fri Dec 14 2018 Danilo Cesar Lemes de Paula <ddepaula@redhat.com> - 
 - libiscsi-fix-connection-to-LUN-with-IPv6-address.patch [bz#1597942]
 - Resolves: bz#1597942
