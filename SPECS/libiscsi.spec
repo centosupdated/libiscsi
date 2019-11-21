@@ -51,7 +51,11 @@ a network.
 
 %build
 sh autogen.sh
+%ifarch %{arm}
+%configure --libdir=%{libiscsi_libdir} --disable-werror
+%else
 %configure --libdir=%{libiscsi_libdir}
+%endif
 make %{?_smp_mflags}
 
 %install
