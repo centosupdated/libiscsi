@@ -1,7 +1,7 @@
 Name: libiscsi
 Summary: iSCSI client library
 Version: 1.18.0
-Release: 7%{?dist}
+Release: 8%{?dist}
 License: LGPLv2+
 URL: https://github.com/sahlberg/%{name}
 
@@ -112,6 +112,11 @@ The libiscsi-devel package includes the header files for libiscsi.
 %{_libdir}/pkgconfig/libiscsi.pc
 
 %changelog
+* Fri Jun 28 2019 Danilo de Paula <ddepaula@redhat.com> - 1.18.0-8
+- Rebuild all virt packages to fix RHEL's upgrade path
+- Resolves: rhbz#1695587
+  (Ensure modular RPM upgrade path)
+
 * Thu Apr 11 2019 Danilo Cesar Lemes de Paula <ddepaula@redhat.com> - 1.18.0-7.el8
 - libiscsi-redhat-Remove-disable-werror-from-spec-file.patch [bz#1581025]
 - Resolves: bz#1581025
